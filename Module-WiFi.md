@@ -1,7 +1,4 @@
-#summary Module WiFi
-
-= Sommaire =
-<wiki:toc max_depth="3" />
+#Sommaire
 
 = Introduction =
 
